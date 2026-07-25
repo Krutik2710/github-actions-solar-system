@@ -74,6 +74,8 @@ jobs:
     docker:
       name: docker
       runs-on: ubuntu-latest
+      permissions:
+        packages: write 
       steps:
           - name: checkout the repository
             uses: actions/checkout@v4
